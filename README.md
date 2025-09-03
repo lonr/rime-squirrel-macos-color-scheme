@@ -4,13 +4,15 @@
 
 A Rime Squirrel color scheme that mimics the macOS input method's appearance.
 
-## 使用方法/How to Use
+## 使用方法 / How to Use
 
 1. 复制 `squirrel.custom.yaml` 文件到 `~/Library/Rime/` 目录
 2. 重新部署 Rime 输入法（在输入法菜单中选择"重新部署"或使用快捷键）
 
-3. Copy the `squirrel.custom.yaml` file to `~/Library/Rime/` directory
-4. Redeploy your Rime input method (select "Deploy" from the input method menu or use the keyboard shortcut)
+<!-- separator -->
+
+1. Copy the `squirrel.custom.yaml` file to `~/Library/Rime/` directory
+2. Redeploy your Rime input method (select "Deploy" from the input method menu or use the keyboard shortcut)
 
 ## 浅色主题 / Light Theme
 
